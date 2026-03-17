@@ -1,0 +1,26 @@
+[
+    {
+    "id": 1,
+    "name": "Banana",
+    "price": 18.99,
+    "imgUrl": "/img/banana.jpg" 
+},
+{
+    "id": 2,
+    "name": "Book",
+    "price": 99.99,
+    "imgUrl": "/img/book.jpg" 
+},
+{
+    "id": 3,
+    "name": "Car",
+    "price": 19.59,
+    "imgUrl": "/img/car.jpg" 
+},
+{
+    "id": 4,
+    "name": "Computer",
+    "price": 12.30,
+    "imgUrl": "/img/computer.jpg" 
+    }
+]

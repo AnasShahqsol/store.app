@@ -1,0 +1,57 @@
+{
+    "users": [
+        {
+            "id":"1",
+            "username": "admin",
+            "password": "098765",
+            "role": "admin",
+            "permission": [
+                "view_dashboard",
+                "view_product",
+                "edit_product",
+                "delete_product"
+            ]
+        },
+        {
+            "id":"2",
+            "username": "manager",
+            "password": "098765",
+            "role": "admin",
+            "permission": [
+                "view_dashboard",
+                "view_product",
+                "edit_product",
+                "delete_product"
+            ]
+        },
+        {
+            "id":"3",
+            "username": "user",
+            "password": "098765",
+            "role": "admin",
+            "permission": [
+                "view_dashboard",
+                "view_product",
+                "edit_product",
+                "delete_product"
+            ]
+        }
+    ],
+    "products":[
+        {
+            "id":"1",
+            "name":"Iphone 15",
+            "price": 999
+        },
+        {
+            "id":"2",
+            "name":"Motorola G ",
+            "price": 1000
+        },
+        {
+            "id":"3",
+            "name":"Infinix hot 30",
+            "price": 4000
+        }
+    ]
+}
